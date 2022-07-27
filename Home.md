@@ -10,4 +10,4 @@ MCUTC：https://www.mcutc.com/threads/1-12-2-500mods-ftbq-r0-98.593/
 
 MCMOD：https://www.mcmod.cn/modpack/224.html
 
-QQ:2033216114
+QQ交流群:961054098
